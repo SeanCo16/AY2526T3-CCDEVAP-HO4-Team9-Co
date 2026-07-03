@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>WhatsUpDLSU Dashboard</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container py-4">
+
+        <div class="text-center mb-3">
+            <h1>WhatsUpDLSU Dashboard</h1>
+            <p> Student and Officer Chart Dashboard </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-12 col-lg-4">
+                <div class="chart-card">
+                    <h4>Officer Event Status</h4>
+                    <canvas id="eventStatusChart"></canvas>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+                <div class="chart-card">
+                    <h4>Student Interested Events</h4>
+                    <canvas id="interestChart"></canvas>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+                <div class="chart-card">
+                    <h4>Upcoming Events per Month</h4>
+                    <canvas id="upcomingChart"></canvas>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
