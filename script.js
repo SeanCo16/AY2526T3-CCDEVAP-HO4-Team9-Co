@@ -1,18 +1,24 @@
 new Chart(
     document.getElementById("eventStatusChart"),
     {
-        type: "pie",
+        type: "bar",
         data: {
             labels: ["Approved", "Pending", "Rejected", "Completed"],
             datasets: [{
-                data: [25, 8, 3, 15],
+                data: [18, 8, 3, 25],
                 backgroundColor: ["LightGreen", "Yellow", "LightCoral", "LightBlue"]
             }]
         },
         options: {
-            responsive: true
+            responsive: true,
+            indexAxis: 'y',
+            plugins: {
+                legend: {
+                    display: false
+                }
             }
         }
+    }
 );
 
 
